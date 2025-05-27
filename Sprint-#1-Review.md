@@ -32,8 +32,8 @@ Challenges Identified
 
 ## Sprint Metrics
 
-Team Satisfaction: 9/10 (The meetings...)
-Sprint Goal Achievement: 100%
+- Team Satisfaction: 9/10 (The meetings...)
+- Sprint Goal Achievement: 100%
 
 ## Next Sprint Focus
 Priority will be given to testing the app, but we should also focus on organizing meetings better or don't meet at all if it isn't necessary. In both cases it's just necessary to consider thing beforehand and decide whether we should meet or not.
