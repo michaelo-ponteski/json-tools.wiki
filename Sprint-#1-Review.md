@@ -37,6 +37,3 @@ Challenges Identified
 
 ## Next Sprint Focus
 Priority will be given to testing the app, but we should also focus on organizing meetings better or don't meet at all if it isn't necessary. In both cases it's just necessary to consider thing beforehand and decide whether we should meet or not.
-
-# Cheers
-## ~Your humble Scrum Master - Michał
